@@ -1,0 +1,12 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+outputs/
+
+# Prometheus local storage
+data/chunks_head/
+data/queries.active
+data/wal/
+data/01M2DJTMRKR08CF7PQ27APCR8E/
+data/01M2DJTMX0QK0HJRBAGDHKA60W/
